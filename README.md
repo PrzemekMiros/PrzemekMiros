@@ -3,8 +3,6 @@
 
 - 👨‍💻 Some of my after work projects are available at [https://przemekmiros.pl/realizacje/](https://przemekmiros.pl/realizacje/)
 
-- 📝 I regularly write articles on [https://przemekmiros.pl/blog/](https://przemekmiros.pl/blog/)
-
 - 📫 How to reach me **kontakt@futurewebstudio.pl**
 
 <h3 align="left">Connect with me:</h3>
